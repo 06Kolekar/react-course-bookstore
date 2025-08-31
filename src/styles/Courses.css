@@ -1,0 +1,67 @@
+.course-list {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .courses {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .course-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    background-color: #f9f9f9;
+    width: 250px;
+    text-align: center;
+  }
+  
+  .course-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .course-card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .course-details {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .course-img {
+    width: 300px;
+    border-radius: 10px;
+  }
+  
+  .rating {
+    margin-top: 10px;
+  }
+  
+  .star {
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  .selected {
+    color: gold;
+  }
+  .add-to-cart-btn {
+    background-color: #4871f6;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #2446df;
+}
